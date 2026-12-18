@@ -6,6 +6,9 @@
 
 A lightweight, interactive desktop web app built in Python for bulk-exporting Canva folders and nested subfolders. Sign in securely with your Canva account (OAuth 2.0 PKCE), preview every detected design, mix and match export formats per file or in batches, and download everything in parallel while mirroring your Canva folder structure.
 
+<img width="1366" height="1468" alt="screenshot" src="https://github.com/user-attachments/assets/f0e679d1-f7a8-42a5-a1ea-4c1564cb35ec" />
+
+
 ## Features
 
 - **Built-in OAuth 2.0 PKCE Login** — Sign in via your browser with automatic token refresh (no manual token copying required).
